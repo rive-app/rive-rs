@@ -4,7 +4,6 @@
 > For a supported runtime, see [Rive's runtimes](https://rive.app/docs/runtimes/getting-started).
 
 ![CI](https://github.com/rive-app/rive-rs/actions/workflows/ci.yml/badge.svg)
-![Discord badge](https://img.shields.io/discord/532365473602600965)
 ![Twitter handle](https://img.shields.io/twitter/follow/rive_app.svg?style=social&label=Follow)
 
 # rive-rs
@@ -32,8 +31,6 @@ open-source runtime libraries allow them to load their animations into apps, gam
 🏡 [Homepage](https://rive.app/)
 
 📘 [Rive Documentation](https://rive.app/community/doc)
-
-🛠 [Rive Forums](https://rive.app/community/forums/home)
 
 ## Getting started
 
