@@ -1,5 +1,5 @@
 > [!WARNING]
-> Rive no longer supports or maintains this runtime. It gets no fixes or support, and there is no guarantee it can read files made with current versions of the Rive editor. The repository stays public for reference.
+> Rive no longer supports or maintains this runtime. It gets no fixes or support, and there is no guarantee it can read files made with current versions of the Rive editor. Rive does not review issues or pull requests. The repository stays public for reference.
 >
 > For a supported runtime, see [Rive's runtimes](https://rive.app/docs/runtimes/getting-started).
 
@@ -50,7 +50,7 @@ $ git submodule update --init
 ...or, when cloning:
 
 ```bash
-$ git clone --recurse-submodules git://github.com/rive-app/rive-rs.git
+$ git clone --recurse-submodules https://github.com/rive-app/rive-rs.git
 ```
 
 ### Running the viewer
@@ -74,9 +74,9 @@ See the [rive-bevy repository](https://github.com/rive-app/rive-bevy) that makes
 
 ## Known issues
 
-The existing [Vello](https://github.com/linebender/vello) render back-end may lead to some inconsistencies in comparison to the original design:
+The [Vello](https://github.com/linebender/vello) render back-end may lead to some inconsistencies in comparison to the original design:
 
 - Image meshes: They can exhibit small inconsistencies at triangle borders, there can be gaps between triangles, transparent meshes will overdraw at triangle borders.
-- Very high number of clips: Vello is currently rendering very high numbers of clips incorrectly.
+- Very high number of clips: Vello renders very high numbers of clips incorrectly.
 - All strokes will have round joins and caps.
 
