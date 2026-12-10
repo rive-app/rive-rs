@@ -77,6 +77,6 @@ See the [rive-bevy repository](https://github.com/rive-app/rive-bevy) that makes
 The [Vello](https://github.com/linebender/vello) render back-end may lead to some inconsistencies in comparison to the original design:
 
 - Image meshes: They can exhibit small inconsistencies at triangle borders, there can be gaps between triangles, transparent meshes will overdraw at triangle borders.
-- Very high number of clips: Vello renders very high numbers of clips incorrectly.
+- Very high number of clips: The pinned Vello revision renders very high numbers of clips incorrectly.
 - All strokes will have round joins and caps.
 
