@@ -10,10 +10,10 @@ the grid of copies.
 
 ## Caveats
 
-The current implementation is a work-in-progress and might exhibit artifacts or
-render incorrectly.
+The implementation is incomplete and might exhibit artifacts or render
+incorrectly.
 
-Only tested on macOS for the time being.
+Only tested on macOS.
 
 [winit]: https://github.com/rust-windowing/winit
 [image]: https://github.com/image-rs/image

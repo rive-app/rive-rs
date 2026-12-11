@@ -1,5 +1,9 @@
+> [!WARNING]
+> Rive no longer supports or maintains this runtime. It gets no fixes or support, and there is no guarantee it can read files made with current versions of the Rive editor. Rive does not review issues or pull requests. The repository stays public for reference.
+>
+> For a supported runtime, see [Rive's runtimes](https://rive.app/docs/runtimes/getting-started).
+
 ![CI](https://github.com/rive-app/rive-rs/actions/workflows/ci.yml/badge.svg)
-![Discord badge](https://img.shields.io/discord/532365473602600965)
 ![Twitter handle](https://img.shields.io/twitter/follow/rive_app.svg?style=social&label=Follow)
 
 # rive-rs
@@ -9,14 +13,13 @@
 A Rust runtime library for [Rive](https://rive.app).
 
 > [!NOTE]  
-> This runtime uses [Vello](https://github.com/linebender/vello) as a render back-end, which has certain limitations. Refer to [Known Issues](#known-issues) for details. Efforts are underway to incorporate the [Rive Renderer](https://rive.app/renderer) as another back-end.
+> This runtime uses [Vello](https://github.com/linebender/vello) as a render back-end, which has certain limitations. Refer to [Known Issues](#known-issues) for details.
 
 ## Table of contents
 
 - ⭐️ [Rive Overview](#rive-overview)
 - 🚀 [Getting Started](#getting-started)
-- 👨‍💻 [Contributing](#contributing)
-- ❓ [Issues](#issues)
+- ❓ [Known issues](#known-issues)
 
 ## Rive overview
 
@@ -28,8 +31,6 @@ open-source runtime libraries allow them to load their animations into apps, gam
 🏡 [Homepage](https://rive.app/)
 
 📘 [Rive Documentation](https://rive.app/community/doc)
-
-🛠 [Rive Forums](https://rive.app/community/forums/home)
 
 ## Getting started
 
@@ -46,7 +47,7 @@ $ git submodule update --init
 ...or, when cloning:
 
 ```bash
-$ git clone --recurse-submodules git://github.com/rive-app/rive-rs.git
+$ git clone --recurse-submodules https://github.com/rive-app/rive-rs.git
 ```
 
 ### Running the viewer
@@ -68,25 +69,11 @@ For even more examples and resources on using Rive at runtime or in other tools,
 
 See the [rive-bevy repository](https://github.com/rive-app/rive-bevy) that makes use of this runtime.
 
-## Contributing
+## Known issues
 
-We love contributions! Check out our [contributing docs](./CONTRIBUTING.md) to get more details into
-how to run this project, the examples, and more all locally.
-
-## Issues
-
-Have an issue with using the runtime, or want to suggest a feature/API to help make your development
-life better? Log an issue in our [issues](https://github.com/rive-app/rive-rs/issues) tab! You
-can also browse older issues and discussion threads there to see solutions that may have worked for
-common problems.
-
-### Known issues
-
-The existing [Vello](https://github.com/linebender/vello) render back-end may lead to some inconsistencies in comparison to the original design:
+The [Vello](https://github.com/linebender/vello) render back-end may lead to some inconsistencies in comparison to the original design:
 
 - Image meshes: They can exhibit small inconsistencies at triangle borders, there can be gaps between triangles, transparent meshes will overdraw at triangle borders.
-- Very high number of clips: Vello is currently rendering very high numbers of clips incorrectly.
+- Very high number of clips: The pinned Vello revision renders very high numbers of clips incorrectly.
 - All strokes will have round joins and caps.
-
-Efforts are being made to make the [Rive Renderer](https://rive.app/renderer) available. You'll then have the choice to select your preferred renderer.
 

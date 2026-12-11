@@ -1,4 +1,4 @@
 # Contributing
 
-We love contributions! If you want to run the project locally to test out changes, run the examples,
-or just see how things work under the hood, read on below.
+Rive no longer maintains this repository and does not review issues or pull requests. You can fork
+it under the terms of the [MIT license](./LICENSE).
